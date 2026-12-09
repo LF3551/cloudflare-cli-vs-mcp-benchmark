@@ -1,0 +1,19 @@
+name = "edge-router"
+main = "src/index.ts"
+compatibility_date = "2026-12-01"
+
+[[kv_namespaces]]
+binding = "SESSION_KV"
+id = "abcd1234abcd1234abcd1234abcd1234"
+
+[[r2_buckets]]
+binding = "ASSETS_BUCKET"
+bucket_name = "prod-assets"
+
+[[d1_databases]]
+binding = "APP_DB"
+database_name = "prod-db"
+database_id = "00000000-0000-0000-0000-000000000001"
+
+[triggers]
+crons = ["*/15 * * * *"]

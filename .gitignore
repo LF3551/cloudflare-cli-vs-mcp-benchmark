@@ -1,0 +1,7 @@
+node_modules/
+.venv/
+results/
+*.log
+.cloudflare/
+dist-wrangler/
+.DS_Store

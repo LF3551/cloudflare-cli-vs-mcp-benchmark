@@ -1,0 +1,16 @@
+{
+  "packages": {
+    "cf": "1.0.0",
+    "wrangler": "4.172.1",
+    "@cloudflare/mcp-server-cloudflare": "0.2.0",
+    "@cloudflare/vite-plugin": "2.0.0",
+    "tiktoken_encoding": "o200k_base"
+  },
+  "runs_per_command": 5,
+  "warmup_runs": 1,
+  "telemetry_env": {
+    "DO_NOT_TRACK": "1",
+    "CF_SEND_TELEMETRY": "false",
+    "WRANGLER_SEND_METRICS": "false"
+  }
+}

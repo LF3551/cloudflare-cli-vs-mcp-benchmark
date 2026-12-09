@@ -1,0 +1,14 @@
+{
+  "name": "cloudflare-cli-vs-mcp-benchmark",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Reproducible benchmark comparing Cloudflare CLI (cf 1.0), Wrangler 4, and Cloudflare MCP Server across latency, RSS memory, and o200k_base context window tokens.",
+  "devDependencies": {
+    "@cloudflare/mcp-server-cloudflare": "0.2.0",
+    "@cloudflare/vite-plugin": "^2.0.0",
+    "cf": "1.0.0",
+    "vite": "^6.0.0",
+    "wrangler": "4.172.1"
+  }
+}
